@@ -15,7 +15,7 @@ A tiny Chrome extension (Manifest V3) that **strips trailing whitespace from eac
 
 1. Open `chrome://extensions`.
 2. Toggle **Developer mode** (top-right).
-3. Click **Load unpacked** and select the `trim-copy-extension` folder.
+3. Click **Load unpacked** and select the `byespace` folder.
 4. Pin the extension and click the icon to toggle.
 
 ## How it works
