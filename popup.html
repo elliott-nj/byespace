@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>byespace</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>byespace/h1>
+      <p class="tagline">Strips trailing whitespace from copied text.</p>
+
+      <label class="toggle">
+        <input type="checkbox" id="enabledToggle" />
+        <span class="slider" aria-hidden="true"></span>
+        <span class="label-text">Enabled</span>
+      </label>
+
+      <section class="demo" aria-label="Try it out">
+        <p class="demo-title">Try copying this:</p>
+        <pre id="sample">hello world   
+this   line   has   trailing   spaces       
+no trailing here
+final line     </pre>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
